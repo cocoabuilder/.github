@@ -49,6 +49,7 @@
 - **버그·기능 제안** — [이슈 열기](https://github.com/cocoabuilder/cocoa/issues/new/choose)
 - **보안 취약점** — 공개 이슈 말고 [비공개 신고](https://github.com/cocoabuilder/cocoa/security/advisories/new)로 보내 주세요.
 - **새 소식** — [변경 기록](https://github.com/cocoabuilder/cocoa/blob/main/CHANGELOG.md)
+- **문의** — [help@cocoabuilder.app](mailto:help@cocoabuilder.app)
 
 © 2026 Knilnadda Co. (큰일났다 컴퍼니) · [이용약관](https://cocoabuilder.app/terms) · [개인정보 처리방침](https://cocoabuilder.app/privacy)
 
@@ -66,6 +67,6 @@
 - **Cocoa Mobile** (iPhone) — pick up the conversations you started on your computer, by text or voice. Available from December 25.
 - Works with **Claude Code · Codex · Gemini CLI · OpenCode** — sign in with the accounts you already use.
 
-[Download at cocoabuilder.app](https://cocoabuilder.app) · [Report a bug](https://github.com/cocoabuilder/cocoa/issues/new/choose) · [Report a vulnerability privately](https://github.com/cocoabuilder/cocoa/security/advisories/new)
+[Download at cocoabuilder.app](https://cocoabuilder.app) · [Report a bug](https://github.com/cocoabuilder/cocoa/issues/new/choose) · [Report a vulnerability privately](https://github.com/cocoabuilder/cocoa/security/advisories/new) · [help@cocoabuilder.app](mailto:help@cocoabuilder.app)
 
 © 2026 Knilnadda Co. · [Terms](https://cocoabuilder.app/terms) · [Privacy](https://cocoabuilder.app/privacy)
